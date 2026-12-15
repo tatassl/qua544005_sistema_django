@@ -52,7 +52,7 @@ MIDDLEWARE = [
     'django.contrib.auth.middleware.AuthenticationMiddleware',
     'django.contrib.messages.middleware.MessageMiddleware',
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
-    'whitenoise.middleware.whiteNoiseMiddleware',
+    'whitenoise.middleware.whiteNoiseMidd=leware',
 ]
 
 ROOT_URLCONF = 'config.urls'
@@ -132,5 +132,5 @@ MAILERS = {
     },
 }
 
-WHITENOISE_USE_FINDERS =True
-WHITENOISE_AUTOREFRESH =DEBUG
+WHITENOISE_USE_FINDERS = True
+WHITENOISE_AUTOREFRESH = DEBUG
